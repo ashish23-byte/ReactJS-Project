@@ -1,0 +1,42 @@
+export const data = [
+    {
+      question: "Which data structure is best for implementing recursion?",
+      option1: "Queue",
+      option2: "Stack",
+      option3: "Linked List",
+      option4: "Tree",
+      ans: 2,
+    },
+    {
+      question: "What is the time complexity of Binary Search in a sorted array?",
+      option1: "O(n)",
+      option2: "O(n log n)",
+      option3: "O(1)",
+      option4: "O(log n)",
+      ans: 4,
+    },
+    {
+      question: "What is the time complexity to access an element in an array?",
+      option1: "O(1)",
+      option2: "O(n)",
+      option3: "O(n log n)",
+      option4: "O(log n)",
+      ans: 1,
+    },
+    {
+      question: "Average case time complexity of Bubble Sort?",
+      option1: "O(n)",
+      option2: "O(log n)",
+      option3: "O(n²)",
+      option4: "O(n log n)",
+      ans: 3,
+    },
+    {
+      question: "Which sorting algorithm is the fastest in average case?",
+      option1: "Bubble Sort",
+      option2: "Selection Sort",
+      option3: "Quick Sort",
+      option4: "Insertion Sort",
+      ans: 3,
+    },
+  ];
